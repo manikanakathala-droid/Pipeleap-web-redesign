@@ -30,6 +30,566 @@
       "source": "/sales-daily-report",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tools",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/glossary",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-outbound-automation-for-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-sales-automation-system-for-early-stage-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-sales",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-sales-automation-system-for-growth-stage-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-sales-automation-system",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-sdr-workflows",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/architecture",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/automated-demo-follow-up-sequence",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/automated-lead-scoring-for-founders",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/automated-outbound-reply-routing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/automated-sales-pipeline-management",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/automate-saas-outbound",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/autonomous-revenue-orchestration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/b2b-outbound-automation-stack",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/b2b-outbound-for-agencies",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/b2b-sales-software-directory",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/best-outbound-sales-tools-directory",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/best-sales-tools-2026",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/brand-assets",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/clay-alternative",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/clay-alternative-for-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/clay-vs-apollo-vs-pipeleap",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/crm-automation-workflows-for-revops",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/enterprise-saas-outbound-automation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/for-managers",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/founder-sales-automation-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/for-reps",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-it-works",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-automate-demo-booking-from-signal",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-automate-sales-follow-up",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-clean-crm-data-automatically",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gtm-audit",
+      "destination": "/pilot",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-build-lead-enrichment-pipeline",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-automate-outbound-emails",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-integrate-crm-with-workflows",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-enrich-b2b-leads-at-scale",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-scale-cold-outreach",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/instantly-vs-smartlead-vs-pipeleap",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hubspot-workflows-alternative",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/integrations",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/intelligent-lead-routing-system",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lead-enrichment-automation-for-agencies",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lead-enrichment-workflows",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/n8n-for-sales-teams",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/n8n-workflow-templates-for-outbound",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-automation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-automation-for-early-stage-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-automation-platform-for-early-stage-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-automation-platform",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-automation-for-saas-founders",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/make-alternative-for-saas-outbound",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/manual-vs-automated-outbound",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/make-com-automation-for-sales",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-automation-platform-for-enterprise-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-automation-platform-for-growth-stage-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-operating-system",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-pipeline-without-sdrs",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-automation-for-saas-cro",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outreach-alternative-for-saas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outreach-io-vs-pipeleap",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outreach-vs-salesloft-vs-pipeleap",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pipeleap-vs-clay",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pipeleap-vs-hubspot",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-sales-automation-gtm-consulting-pipeleap",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pipeleap-vs-zapier",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pipeleap-vs-make",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pipeleap-vs-outreach",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pipeline-automation-for-sales-managers",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/platform",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pilot",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/product",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/outbound-sales-automation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/revops-workflow-orchestration-platform",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/results",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/reducing-sales-manual-data-entry",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/saas-pipeline-generation-automation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/revenue-automation-platform",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/saas-sales-team-workflow-automation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/saas-workflow-orchestration",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sales-automation-for-saas-cso",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/saas-startup-outbound-system",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sales-workflow-automation-for-vp-sales",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sales-ops-audit",
+      "destination": "/pilot",
+      "permanent": true
+    },
+    {
+      "source": "/series-a-saas-outbound-system",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/security",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/scale-outbound-enterprise-revenue-team",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sales-operations-platform",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/signal-based-account-prioritization",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/signal-based-outbound-automation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/smartlead-alternative-for-outbound-automation",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/salesloft-alternatives-for-revops",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/transform-your-outbound-sales-motion-into-a-predictable-revenue-engine",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/why-saas-outbound-fails",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/why-is-my-outbound-reply-rate-low",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/workflows",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/zapier-alternative-for-saas-outbound",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/zapier-alternatives-for-outbound",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/zapier-vs-make-vs-pipeleap",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
